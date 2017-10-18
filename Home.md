@@ -39,6 +39,9 @@
    ```
 
 ## Update
+1. Publish (integer) representing amount of equipment at 'hospital/id/equipment/name'
+
+Where 'id' is the selected hospital id and 'name' is the equipment name (e.g. "ER")
 
 ## Logout
 1. Publish `-1` (integer) to `user/@username/hospital`
