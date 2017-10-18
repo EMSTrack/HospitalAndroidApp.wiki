@@ -38,8 +38,6 @@
    }
    ```
 
-6. 
-
 ## Update
 
 ## Logout
