@@ -27,13 +27,13 @@
    {
 	"equipment": [
             {
-	        "name": "X-Ray", 
+                "name": "X-Ray",
                 "toggleable": true
             },
             {
-	        "name": "ER", 
-	        "toggleable": false
-	    }
+                "name": "ER",
+                "toggleable": false
+            }
         ]
    }
    ```
