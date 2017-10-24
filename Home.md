@@ -21,7 +21,7 @@
 
 4. Publish selected `id` (integer) to `user/@username/hospital`.
 
-5. Subscribe to selected hospital id config file at 'hospital/id/metadata'. Expected format is:
+5. Subscribe to selected hospital id config file at `hospital/id/metadata`. Expected format is:
 
    ```
    {
